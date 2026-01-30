@@ -1,0 +1,47 @@
+:root {
+  --bg-color: #121212;
+  --text-color: #ffffff;
+  --primary: #f0f0f0;
+
+  /* Game Colors */
+  --green: #00a74a;
+  --red: #9f0f17;
+  --yellow: #cca707;
+  --blue: #094a8f;
+
+  --green-light: #13ff7c;
+  --red-light: #ff3c4b;
+  --yellow-light: #fed93f;
+  --blue-light: #1c8cff;
+
+  font-family: "Inter", system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: dark;
+  color: var(--text-color);
+  background-color: var(--bg-color);
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  justify-content: center;
+  min-width: 320px;
+  min-height: 100vh;
+  overflow: hidden; /* Prevent scrolling */
+  user-select: none; /* Prevent text selection during game */
+  -webkit-tap-highlight-color: transparent;
+}
+
+#root {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+button {
+  cursor: pointer;
+}

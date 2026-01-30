@@ -1,0 +1,39 @@
+.simon-button {
+  width: 100%;
+  height: 100%;
+  border-radius: 20px;
+  border: none;
+  background-color: var(--btn-color);
+  transition: transform 0.1s, box-shadow 0.1s, filter 0.1s;
+  /* Neumorphic shadow / depth */
+  box-shadow: inset 0 0 20px rgba(0,0,0,0.3), 0 4px 6px rgba(0,0,0,0.3);
+  position: relative;
+  overflow: hidden;
+}
+
+.simon-button:active:not(:disabled) {
+  transform: scale(0.96);
+  box-shadow: inset 0 0 30px rgba(0,0,0,0.5);
+}
+
+.simon-button.active {
+  background-color: var(--btn-color-light);
+  box-shadow: 0 0 30px var(--btn-color-light);
+  transform: scale(1.02);
+  z-index: 2;
+}
+
+.simon-button:disabled {
+  cursor: not-allowed; /* Or default */
+}
+
+/* Specific button shapes if we want a circle split in 4?
+   For now, we'll assume a grid of 4 buttons which looks modern enough.
+   If we want the classic circle, we need border-radius tricks.
+*/
+
+/* Let's use specific border radii for the quarters circle look */
+.simon-button.green { border-top-left-radius: 100%; }
+.simon-button.red   { border-top-right-radius: 100%; }
+.simon-button.yellow { border-bottom-left-radius: 100%; }
+.simon-button.blue  { border-bottom-right-radius: 100%; }
